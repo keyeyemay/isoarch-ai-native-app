@@ -1,0 +1,39 @@
+.app-pagination.pagination {
+  --bs-pagination-color: var(--color-text-primary);
+  --bs-pagination-hover-color: var(--color-accent-dark);
+  --bs-pagination-focus-color: var(--color-accent-dark);
+  --bs-pagination-focus-box-shadow: 0 0 0 0.2rem rgba(207, 59, 59, 0.25);
+  --bs-pagination-active-bg: var(--color-accent);
+  --bs-pagination-active-border-color: var(--color-accent);
+  --bs-pagination-border-color: var(--color-border);
+  --bs-pagination-font-size: 13px;
+  --bs-pagination-padding-x: 10px;
+  --bs-pagination-padding-y: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 4px;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.app-pagination .page-link {
+  min-width: 36px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.app-pagination .disabled .page-link {
+  cursor: default;
+}
+
+/* Телефон: 1 … 4 [5] 6 … 132 и четыре стрелки помещаются в одну строку на ширине 360px. */
+@media (max-width: 575.98px) {
+  .app-pagination.pagination {
+    --bs-pagination-padding-x: 6px;
+    --bs-pagination-font-size: 12px;
+  }
+
+  .app-pagination .page-link {
+    min-width: 28px;
+  }
+}

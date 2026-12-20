@@ -1,0 +1,43 @@
+{
+  "name": "isoarch-ai-native-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "oxlint",
+    "tauri": "tauri",
+    "set-host": "node scripts/set-host.mjs",
+    "fetch-model": "node scripts/fetch-model.mjs",
+    "generate-api": "node scripts/generate-api.mjs",
+    "calibrate": "node scripts/calibrate.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@reduxjs/toolkit": "^2.14.0",
+    "@tauri-apps/api": "^2.13.0",
+    "axios": "^1.21.1",
+    "bootstrap": "^5.3.8",
+    "react": "^19.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.3.1",
+    "react-redux": "^9.3.1",
+    "react-router-dom": "^7.18.5"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "oxlint": "^1.89.0",
+    "swagger-typescript-api": "^13.14.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.5"
+  },
+  "allowScripts": {
+    "onnxruntime-node@1.30.0": true
+  }
+}
